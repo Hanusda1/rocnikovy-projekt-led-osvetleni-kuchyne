@@ -150,3 +150,27 @@ Při realizaci jsem získal praktické zkušenosti s LED osvětlením, napájec�
 Zároveň jsem si uvědomil důležitost dodržování bezpečnostních pravidel při práci s elektrickým proudem.
 
 S výsledkem jsem spokojený, protože jsem vytvořil praktické osvětlení, které má každodenní využití v domácnosti.
+
+# 9. Doporučená literatura a užitečné zdroje
+
+Pokud by si někdo chtěl vytvořit podobné LED osvětlení, může využít následující zdroje:
+
+1. **MEAN WELL – Technická dokumentace napájecího zdroje**
+   - [Oficiální datasheet řady LPV-35](https://www.meanwell.com/Upload/PDF/LPV-35/LPV-35-SPEC.PDF)
+   - Technické parametry, zapojení a bezpečnostní informace o napájecím zdroji.
+
+2. **LED pásky – princip fungování a výběr**
+   - [LEDVANCE](https://www.ledvance.com/)
+   - Informace o LED osvětlení, světelných zdrojích a jejich použití.
+
+3. **LED osvětlení a napájecí zdroje**
+   - [TME – Elektronické součástky](https://www.tme.eu/cz/)
+   - Technické parametry LED pásků, napájecích zdrojů a potřebného příslušenství.
+
+4. **Bezpečnost při práci s elektřinou**
+   - [TIČR – Technická inspekce České republiky](https://www.ticr.eu/)
+   - Informace o bezpečnosti elektrických zařízení a odborné způsobilosti.
+
+5. **Základy elektrotechniky**
+   - Ohmův zákon, elektrický výkon, napětí a proud.
+   - Výukové materiály z hodin elektrotechniky.
