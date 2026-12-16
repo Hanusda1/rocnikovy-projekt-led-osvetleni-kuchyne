@@ -153,7 +153,7 @@ Zároveň jsem si uvědomil důležitost dodržování bezpečnostních pravidel
 
 S výsledkem jsem spokojený, protože jsem vytvořil praktické osvětlení, které má každodenní využití v domácnosti.
 
-Rovněž děkuji otcovi za veškerou pomoc. 
+Rovněž děkuji otci za veškerou pomoc. 
 
 ## 9. Doporučená literatura - doporučené návody a tutoriály
 
