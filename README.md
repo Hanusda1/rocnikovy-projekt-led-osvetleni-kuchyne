@@ -137,7 +137,7 @@ Napájecí zdroj má maximální výkon 36 W a maximální výstupní proud 3 A.
 
 ## 7. Video ukázka
 
-[▶ Přehrát / stáhnout video LED osvětlení]([[led-osvetleni.mp4](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/Video-LEDky/led-osvetleni.mp4)](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/v1.0/led-osvetleni.mp4))
+[▶ Přehrát / stáhnout video LED osvětlení]([[[led-osvetleni.mp4](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/Video-LEDky/led-osvetleni.mp4)](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/v1.0/led-osvetleni.mp4)](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/Video-LEDky/led-osvetleni.mp4))
 
 ## 8. Výsledek a závěr
 
