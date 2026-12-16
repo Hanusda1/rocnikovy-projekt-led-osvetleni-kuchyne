@@ -151,26 +151,26 @@ Zároveň jsem si uvědomil důležitost dodržování bezpečnostních pravidel
 
 S výsledkem jsem spokojený, protože jsem vytvořil praktické osvětlení, které má každodenní využití v domácnosti.
 
-# 9. Doporučená literatura a užitečné zdroje
+## 9. Doporučená literatura - doporučené návody a tutoriály
 
-Pokud by si někdo chtěl vytvořit podobné LED osvětlení, může využít následující zdroje:
+Pokud by si někdo chtěl vytvořit podobné LED osvětlení pod kuchyňskou linku, mohou mu pomoci následující návody a videa.
 
-1. **MEAN WELL – Technická dokumentace napájecího zdroje**
-   - [Oficiální datasheet řady LPV-35](https://www.meanwell.com/Upload/PDF/LPV-35/LPV-35-SPEC.PDF)
-   - Technické parametry, zapojení a bezpečnostní informace o napájecím zdroji.
+### 1. Instalace LED pásku pod kuchyňskou linku
+- [YouTube – Návody na instalaci LED pásků](https://www.youtube.com/results?search_query=instalace+LED+p%C3%A1sku+pod+kuchy%C5%88skou+linku)
+- Praktické ukázky montáže LED pásků a jejich umístění pod kuchyňskou linku.
 
-2. **LED pásky – princip fungování a výběr**
-   - [LEDVANCE](https://www.ledvance.com/)
-   - Informace o LED osvětlení, světelných zdrojích a jejich použití.
+### 2. Zapojení LED pásku na 12 V
+- [YouTube – Jak zapojit LED pásek 12 V](https://www.youtube.com/results?search_query=jak+zapojit+LED+p%C3%A1sek+12V)
+- Vysvětlení zapojení LED pásku, napájecího zdroje a správné polarity.
 
-3. **LED osvětlení a napájecí zdroje**
-   - [TME – Elektronické součástky](https://www.tme.eu/cz/)
-   - Technické parametry LED pásků, napájecích zdrojů a potřebného příslušenství.
+### 3. Montáž LED pásku do hliníkové lišty
+- [YouTube – Montáž LED pásku do hliníkového profilu](https://www.youtube.com/results?search_query=mont%C3%A1%C5%BE+LED+p%C3%A1sku+do+hlin%C3%ADkov%C3%A9+li%C5%A1ty)
+- Ukázka upevnění LED pásku, použití krycí lišty a rozptylování světla.
 
-4. **Bezpečnost při práci s elektřinou**
-   - [TIČR – Technická inspekce České republiky](https://www.ticr.eu/)
-   - Informace o bezpečnosti elektrických zařízení a odborné způsobilosti.
+### 4. Výběr správného napájecího zdroje
+- [YouTube – Jak vybrat napájecí zdroj pro LED pásek](https://www.youtube.com/results?search_query=jak+vybrat+nap%C3%A1jec%C3%AD+zdroj+pro+LED+p%C3%A1sek)
+- Výpočet potřebného výkonu a proudu podle délky a příkonu LED pásku.
 
-5. **Základy elektrotechniky**
-   - Ohmův zákon, elektrický výkon, napětí a proud.
-   - Výukové materiály z hodin elektrotechniky.
+### 5. Kompletní návody na LED osvětlení kuchyně
+- [YouTube – LED osvětlení kuchyňské linky](https://www.youtube.com/results?search_query=LED+osv%C4%9Btlen%C3%AD+kuchy%C5%88sk%C3%A9+linky+DIY)
+- Inspirace a kompletní postupy realizace
