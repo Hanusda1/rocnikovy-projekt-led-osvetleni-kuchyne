@@ -1,4 +1,4 @@
-# M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-
+# rocnikovy-projekt-led-osvetleni-kuchyne
 
 Zadání: 
 1. Cíl vašeho ročníkového projektu. Můžete jej popsat i ve stylu zadání.
