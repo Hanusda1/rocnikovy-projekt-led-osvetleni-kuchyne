@@ -137,7 +137,7 @@ Napájecí zdroj má maximální výkon 36 W a maximální výstupní proud 3 A.
 
 ## 7. Video ukázka
 
-[▶ Přehrát / stáhnout video LED osvětlení](sha256:9da68b8af62499c7fbe917865bacbddc846c5b534835e6b683255c24eae2592f)
+[▶ Přehrát / stáhnout video LED osvětlení](led-osvetleni.mp4)
 
 ## 8. Výsledek a závěr
 
