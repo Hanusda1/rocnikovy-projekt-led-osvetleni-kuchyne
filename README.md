@@ -135,7 +135,11 @@ I = 20 / 12
 
 Napájecí zdroj má maximální výkon 36 W a maximální výstupní proud 3 A. Pro použitý LED pásek je tedy výkonově dostačující.
 
-## 7. Výsledek a závěr
+## 7. Video ukázka
+
+[▶ Přehrát / stáhnout video LED osvětlení](LED-osvetleni)
+
+## 8. Výsledek a závěr
 
 Výsledkem projektu je funkční LED osvětlení pod kuchyňskou poličkou, které lze ovládat pomocí klasického vypínače.
 
