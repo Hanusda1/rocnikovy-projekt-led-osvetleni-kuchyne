@@ -139,6 +139,8 @@ Napájecí zdroj má maximální výkon 36 W a maximální výstupní proud 3 A.
 
 [[▶ Přehrát / stáhnout video LED osvětlení]([[[led-osvetleni.mp4](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/Video-LEDky/led-osvetleni.mp4)](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/v1.0/led-osvetleni.mp4)](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/Video-LEDky/led-osvetleni.mp4))](https://github.com/Hanusda1/M-j-ro-n-kov-na-t-ma-zapojen-LED-p-sk-v-kuchyni.-/releases/download/Video-LEDky/led-osvetleni.mp4)
 
+Ve videu mám transformátor, který jsem použil jenom provizorně. 
+
 ## 8. Výsledek a závěr
 
 Výsledkem projektu je funkční LED osvětlení pod kuchyňskou poličkou, které lze ovládat pomocí klasického vypínače.
@@ -150,6 +152,8 @@ Při realizaci jsem získal praktické zkušenosti s LED osvětlením, napájec�
 Zároveň jsem si uvědomil důležitost dodržování bezpečnostních pravidel při práci s elektrickým proudem.
 
 S výsledkem jsem spokojený, protože jsem vytvořil praktické osvětlení, které má každodenní využití v domácnosti.
+
+Rovněž děkuji otcovi za veškerou pomoc. 
 
 ## 9. Doporučená literatura - doporučené návody a tutoriály
 
